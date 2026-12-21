@@ -18,10 +18,8 @@
 //
 // Author: Ivana Hrivnacova; IPN Orsay
 
-#include <iomanip>
-#include <vector>
+#include "TstGeometryViaRoot.hh"
 
-#include "Riostream.h"
 #include "TGeoArb8.h"
 #include "TGeoBBox.h"
 #include "TGeoCompositeShape.h"
@@ -46,7 +44,10 @@
 #include "TGeoXtru.h"
 #include "TMath.h"
 
-#include "TstGeometryViaRoot.hh"
+#include <iomanip>
+#include <iostream>
+#include <vector>
+
 
 using ROOT::Geom::Vertex_t;
 

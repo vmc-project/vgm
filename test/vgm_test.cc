@@ -41,7 +41,6 @@
 //
 // Author: Ivana Hrivnacova; IPN Orsay
 
-#include "TApplication.h"
 #include "TGeoManager.h"
 
 #ifdef VGM_WITH_G4ROOT
@@ -67,9 +66,6 @@
 
 int main(int argc, char** argv)
 {
-  // Root
-  TApplication theApp("otherwise it does not work", &argc, argv);
-
   if (argc < 5 || argc > 10) {
     std::cerr << " Usage: " << std::endl;
     std::cerr << " vgm_test inputType inputFactory outputFactory outputXML "
