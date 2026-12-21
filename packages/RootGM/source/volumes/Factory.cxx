@@ -51,7 +51,11 @@
 #include "RootGM/volumes/Volume.h"
 #include "RootGM/volumes/VolumeMap.h"
 
-#include "RVersion.h"
+#if __has_include(<ROOT/RVersion.hxx>)
+#include <ROOT/RVersion.hxx>
+#else
+#include <RVersion.h>
+#endif
 #include "TGeoArb8.h"
 #include "TGeoCompositeShape.h"
 #include "TGeoCone.h"

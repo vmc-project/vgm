@@ -488,6 +488,7 @@ void TstDetectorConstruction::DrawRootGeometry() const
 
   // Draw Root geometry
   //
+  TApplication theApp("vgm", nullptr, nullptr, nullptr, -1);
   new TCanvas("vgm", "vgm test", 200, 10, 700, 500);
   gGeoManager->SetVisLevel(4);
   gGeoManager->SetVisOption(0);
@@ -495,7 +496,7 @@ void TstDetectorConstruction::DrawRootGeometry() const
 
   gGeoManager->GetTopVolume()->Draw("ogl");
   // gGeoManager->GetTopVolume()->Raytrace();
-  gApplication->Run();
+  theApp.Run();
 
   std::cout << "TstDetectorConstruction::DrawRootGeometry() finished"
             << std::endl;

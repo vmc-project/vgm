@@ -27,6 +27,7 @@ class TGeoManager;
 class TGeoVolume;
 class TGeoMedium;
 class TGeoScale;
+class TGeoShape;
 
 class TstGeometryViaRoot : public TstVGeometry
 {
