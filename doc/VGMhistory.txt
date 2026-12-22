@@ -10,6 +10,16 @@
  The Virtual Geometry Model - Versions
 =========================================
   22/12/2026
+  version 5.5.2
+    - Updated the installed VGM CMake configuration to require CMake 3.16
+      and use the 3.16...3.27 policy range, matching the main project.
+      Removes the deprecated compatibility warning when loading VGM.
+
+    Tested with Root 6.42/02, Geant4 11.5
+    (with embedded CLHEP 2.4.7.1)
+    Mac OSX 26.4.1: with Apple clang version 21.0.0
+
+  22/12/2026
   version 5.5.1
     - Migration to ROOT 6.42/02:
       - Replaced deprecated ROOT headers and added missing forward declaration
