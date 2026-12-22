@@ -9,6 +9,18 @@
 
  The Virtual Geometry Model - Versions
 =========================================
+  22/12/2026
+  version 5.5.1
+    - Migration to ROOT 6.42/02:
+      - Replaced deprecated ROOT headers and added missing forward declaration
+      - Moved TApplication initialization to ROOT visualization to preserve
+        vgm_test command-line arguments
+    - Updated reference outputs for Geant4 11.5 (G4Hype navigation fixes)
+
+    Tested with Root 6.42/02, Geant4 11.5
+    (with embedded CLHEP 2.4.7.1)
+    Mac OSX 26.4.1: with Apple clang version 21.0.0
+
   15/09/2026
   version 5.5
     - Make tessellatedSolid optional in vgm_test

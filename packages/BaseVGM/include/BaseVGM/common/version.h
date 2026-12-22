@@ -18,7 +18,7 @@
 ///
 /// \author Ivana Hrivnacova; IJClab Orsay
 
-#define VGM_RELEASE "5.5"
-#define VGM_RELEASE_DATE "15 September 2026"
+#define VGM_RELEASE "5.5.1"
+#define VGM_RELEASE_DATE "22 December 2026"
 
 #endif // BASE_VGM_VERSION_H
