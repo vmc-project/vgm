@@ -24,11 +24,11 @@
 #
 # I. Hrivnacova, 04/06/2014
 
-# Support CMake >= 3.8
-cmake_policy(VERSION 3.8)
-if(CMAKE_VERSION VERSION_LESS 3.8)
-  message(FATAL_ERROR "VGMConfig requires CMake 3.8 or newer")
+# Support CMake >= 3.16, matching the VGM project requirements.
+if(CMAKE_VERSION VERSION_LESS 3.16)
+  message(FATAL_ERROR "VGMConfig requires CMake 3.16 or newer")
 endif()
+cmake_policy(VERSION 3.16...3.27)
 
 # Compute installation prefix relative to this file
 get_filename_component(_dir "${CMAKE_CURRENT_LIST_FILE}" PATH)
